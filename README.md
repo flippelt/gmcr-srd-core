@@ -14,6 +14,7 @@ Cada sistema é um pacote npm publicado independentemente — você instala só 
 | --- | --- | --- | --- |
 | [`@lippelt/srd-core`](packages/core) | [![npm](https://img.shields.io/npm/v/@lippelt/srd-core?label=)](https://www.npmjs.com/package/@lippelt/srd-core) | Contrato + registro | MIT |
 | [`@lippelt/srd-dnd-3.5`](packages/dnd-3.5) | [![npm](https://img.shields.io/npm/v/@lippelt/srd-dnd-3.5?label=)](https://www.npmjs.com/package/@lippelt/srd-dnd-3.5) | D&D 3.5 — SRD 3.5 | OGL 1.0a (WotC) |
+| [`@lippelt/srd-d20-modern`](packages/d20-modern) | [![npm](https://img.shields.io/npm/v/@lippelt/srd-d20-modern?label=)](https://www.npmjs.com/package/@lippelt/srd-d20-modern) | d20 Modern — MSRD | OGL 1.0a (WotC) |
 | [`@lippelt/srd-dnd5e-2014`](packages/dnd5e-2014) | [![npm](https://img.shields.io/npm/v/@lippelt/srd-dnd5e-2014?label=)](https://www.npmjs.com/package/@lippelt/srd-dnd5e-2014) | D&D 5e (2014) — SRD 5.1 | CC-BY 4.0 (WotC) |
 | [`@lippelt/srd-dnd5e-2024`](packages/dnd5e-2024) | [![npm](https://img.shields.io/npm/v/@lippelt/srd-dnd5e-2024?label=)](https://www.npmjs.com/package/@lippelt/srd-dnd5e-2024) | D&D 5e (2024) — SRD 5.2 | CC-BY 4.0 (WotC) |
 | [`@lippelt/srd-pathfinder-1e`](packages/pathfinder-1e) | [![npm](https://img.shields.io/npm/v/@lippelt/srd-pathfinder-1e?label=)](https://www.npmjs.com/package/@lippelt/srd-pathfinder-1e) | Pathfinder 1e — PRD | OGL 1.0a (Paizo) |
@@ -149,7 +150,7 @@ O workflow valida que a versão da tag bate com a do `package.json` (e que o nom
 Já logado como `lippelt` no npm (`npm login`). Uma vez para todos os pacotes já publicados (2 s entre um e outro, senão o npm rate-limit):
 
 ```bash
-for pkg in core dnd-3.5 dnd5e-2014 dnd5e-2024 pathfinder-1e pathfinder-2e starfinder-1e starfinder-2e lancer gumshoe daggerheart candela-obscura npcgen; do
+for pkg in core dnd-3.5 d20-modern dnd5e-2014 dnd5e-2024 pathfinder-1e pathfinder-2e starfinder-1e starfinder-2e lancer gumshoe daggerheart candela-obscura npcgen; do
   npm trust github "@lippelt/srd-$pkg" --file release.yml --repo flippelt/gmcr-srd-systems --allow-publish -y
   sleep 2
 done
